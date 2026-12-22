@@ -1,7 +1,7 @@
  Task 4: Basic Chatbot 
 
 ## Project Description
-A simple rule-based chatbot developed using Python. It interacts with users through text messages and provides predefined responses based on the user's input.
+A simple rule-based chatbot developed by using Python. It interacts with users through text messages and provides predefined responses based on the user's input.
 
 The chatbot can respond to greetings, general questions, Python-related questions, and thank-you messages. It continues the conversation until the user enters "bye".
 
