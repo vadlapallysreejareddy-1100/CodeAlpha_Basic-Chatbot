@@ -34,8 +34,8 @@ The chatbot can respond to greetings, general questions, Python-related question
 5. Enter messages in the terminal to interact with the chatbot.
 6. Type "bye" to end the conversation.
 
-## Expected Output
-The chatbot accepts messages from the user and displays suitable predefined responses.
+##  Output
+The chatbot accepts the messages from the user and displays suitable predefined responses.
 
-## Conclusion
-This project helped me understand the basics of Python programming, conditional statements, loops, and user interaction by developing a simple rule-based chatbot.
+## What I learned
+The project helped me to understand  the basics of Python programming, conditional statements, loops, and user interaction by developing a simple rule-based chatbot.
