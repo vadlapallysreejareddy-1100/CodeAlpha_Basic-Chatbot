@@ -7,9 +7,13 @@ The chatbot can respond to greetings, answers simple questions, and end the conv
 
 ## Features
 -Greets the user with a welcome message.
+
 -Responds to "hello" and "how are you".
+
 -Answers simple predefined questions.
+
 -Ends the conversation when the user types "bye".
+
 -Displays a default response for unknown messages.
 
 ## Technologies Used
