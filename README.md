@@ -6,15 +6,15 @@ A simple rule-based chatbot developed by using Python. It interacts with users t
 The chatbot can respond to greetings, answers simple questions, and end the conversation until the user enters "bye".
 
 ## Features
--Greets the user with a welcome message.
+- Greets the user with a welcome message.
 
--Responds to "hello" and "how are you".
+- Responds to "hello" and "how are you".
 
--Answers simple predefined questions.
+- Answers simple predefined questions.
 
--Ends the conversation when the user types "bye".
+- Ends the conversation when the user types "bye".
 
--Displays a default response for unknown messages.
+- Displays a default response for unknown messages.
 
 ## Technologies Used
 - Python Programming Language
